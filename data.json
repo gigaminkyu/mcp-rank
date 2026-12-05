@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "source": {
   "repo": "darjeeling/awesome-mcp-korea",
   "url": "https://github.com/darjeeling/awesome-mcp-korea"
  },
- "count": 159,
+ "count": 161,
  "listed": 53,
- "found": 106,
+ "found": 108,
  "dropped": [
   "workbookbulb863/korean-law-alio-mcp",
   "jaykim429/korea-statistic-MCP-cginside",
   "woongaro/KMA-WEATHER-MCP"
  ],
  "history": {
-  "prev": "2026-12-03",
-  "baseline": "2026-11-27",
-  "days": 89
+  "prev": "2026-12-04",
+  "baseline": "2026-11-28",
+  "days": 90
  },
  "servers": [
   {
@@ -25,9 +25,9 @@
    "source": "목록",
    "name": "kordoc",
    "owner": "chrisryugj",
-   "stars": 3224,
+   "stars": 3230,
    "forks": 560,
-   "issues": 4,
+   "issues": 5,
    "language": "TypeScript",
    "license": "MIT",
    "topics": [
@@ -56,7 +56,7 @@
    "homepage": "https://pubax.org/kordoc/",
    "pushed_at": "2026-12-04",
    "created_at": "2026-03-28",
-   "days_idle": 0,
+   "days_idle": 1,
    "readme_len": 10937,
    "releases": 1,
    "install": "npx kordoc",
@@ -70,7 +70,7 @@
    "rank": 1,
    "rank_delta": 0,
    "is_new": false,
-   "star_delta": 74,
+   "star_delta": 72,
    "star_delta_days": 7
   },
   {
@@ -80,7 +80,7 @@
    "source": "목록",
    "name": "korean-law-mcp",
    "owner": "chrisryugj",
-   "stars": 2958,
+   "stars": 2962,
    "forks": 604,
    "issues": 2,
    "language": "TypeScript",
@@ -111,7 +111,7 @@
    "homepage": "https://pubax.org/law/",
    "pushed_at": "2026-12-03",
    "created_at": "2025-12-19",
-   "days_idle": 0,
+   "days_idle": 1,
    "readme_len": 19306,
    "releases": 1,
    "install": "npx korean-law-mcp",
@@ -125,7 +125,7 @@
    "rank": 2,
    "rank_delta": 0,
    "is_new": false,
-   "star_delta": 20,
+   "star_delta": 21,
    "star_delta_days": 7
   },
   {
@@ -136,7 +136,7 @@
    "name": "stock-screener",
    "owner": "xang1234",
    "stars": 435,
-   "forks": 143,
+   "forks": 144,
    "issues": 30,
    "language": "Python",
    "license": "Apache-2.0",
@@ -171,7 +171,7 @@
    "rank": 3,
    "rank_delta": 0,
    "is_new": false,
-   "star_delta": 9,
+   "star_delta": 8,
    "star_delta_days": 7
   },
   {
@@ -204,7 +204,7 @@
    ],
    "gh_desc": "다이소·편의점 재고와 생활 정보를 AI에서 바로 조회하세요. 설치·API 키 없는 공개 MCP, 웹 링크 조회, CLI·Skill을 지원합니다.",
    "homepage": "https://daiso-mcp.aka.page",
-   "pushed_at": "2026-12-03",
+   "pushed_at": "2026-12-04",
    "created_at": "2026-02-28",
    "days_idle": 0,
    "readme_len": 10688,
@@ -230,7 +230,7 @@
    "source": "목록",
    "name": "korea-stock-mcp",
    "owner": "jjlabsio",
-   "stars": 195,
+   "stars": 196,
    "forks": 47,
    "issues": 3,
    "language": "TypeScript",
@@ -240,7 +240,7 @@
    "homepage": "https://korea-stock-mcp-landing.vercel.app/",
    "pushed_at": "2026-12-03",
    "created_at": "2025-09-06",
-   "days_idle": 0,
+   "days_idle": 1,
    "readme_len": 14082,
    "releases": 1,
    "install": "",
@@ -254,8 +254,63 @@
    "rank": 5,
    "rank_delta": 0,
    "is_new": false,
-   "star_delta": 9,
+   "star_delta": 10,
    "star_delta_days": 7
+  },
+  {
+   "repo": "Kiwoom-Securities/Kiwoom-REST-API",
+   "desc": "키움증권 공식 REST API SDK · CLI · MCP 서버 (국내·미국 주식 337 API)",
+   "category": "📊 Public Data",
+   "source": "발굴",
+   "name": "Kiwoom-REST-API",
+   "owner": "Kiwoom-Securities",
+   "stars": 155,
+   "forks": 38,
+   "issues": 5,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "topics": [
+    "ai-agents",
+    "algorithmic-trading",
+    "claude",
+    "cli",
+    "finance",
+    "fintech",
+    "kiwoom",
+    "korea",
+    "llm",
+    "mcp",
+    "mcp-server",
+    "openapi",
+    "python",
+    "quant",
+    "rest-api",
+    "sdk",
+    "securities",
+    "stock-trading",
+    "trading",
+    "websocket"
+   ],
+   "gh_desc": "키움증권 공식 REST API SDK · CLI · MCP 서버 (국내·미국 주식 337 API)",
+   "homepage": "https://openapi.kiwoom.com",
+   "pushed_at": "2026-12-03",
+   "created_at": "2025-08-26",
+   "days_idle": 1,
+   "readme_len": 14097,
+   "releases": 1,
+   "install": "",
+   "score": {
+    "total": 81.9,
+    "popularity": 21.9,
+    "upkeep": 30.0,
+    "docs": 20.0,
+    "trust": 10.0
+   },
+   "rank": 6,
+   "rank_delta": 2,
+   "is_new": false,
+   "star_delta": null,
+   "star_delta_days": null
   },
   {
    "repo": "treesoop/hwp-mcp",
@@ -298,8 +353,8 @@
     "docs": 20.0,
     "trust": 10.0
    },
-   "rank": 6,
-   "rank_delta": 0,
+   "rank": 7,
+   "rank_delta": -1,
    "is_new": false,
    "star_delta": 4,
    "star_delta_days": 7
@@ -353,66 +408,11 @@
     "docs": 20.0,
     "trust": 10.0
    },
-   "rank": 7,
-   "rank_delta": 0,
+   "rank": 8,
+   "rank_delta": -1,
    "is_new": false,
    "star_delta": 1,
    "star_delta_days": 7
-  },
-  {
-   "repo": "Kiwoom-Securities/Kiwoom-REST-API",
-   "desc": "키움증권 공식 REST API SDK · CLI · MCP 서버 (국내·미국 주식 337 API)",
-   "category": "📊 Public Data",
-   "source": "발굴",
-   "name": "Kiwoom-REST-API",
-   "owner": "Kiwoom-Securities",
-   "stars": 100,
-   "forks": 31,
-   "issues": 5,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "topics": [
-    "ai-agents",
-    "algorithmic-trading",
-    "claude",
-    "cli",
-    "finance",
-    "fintech",
-    "kiwoom",
-    "korea",
-    "llm",
-    "mcp",
-    "mcp-server",
-    "openapi",
-    "python",
-    "quant",
-    "rest-api",
-    "sdk",
-    "securities",
-    "stock-trading",
-    "trading",
-    "websocket"
-   ],
-   "gh_desc": "키움증권 공식 REST API SDK · CLI · MCP 서버 (국내·미국 주식 337 API)",
-   "homepage": "https://openapi.kiwoom.com",
-   "pushed_at": "2026-12-03",
-   "created_at": "2025-08-26",
-   "days_idle": 1,
-   "readme_len": 14097,
-   "releases": 1,
-   "install": "",
-   "score": {
-    "total": 80.0,
-    "popularity": 20.0,
-    "upkeep": 30.0,
-    "docs": 20.0,
-    "trust": 10.0
-   },
-   "rank": 8,
-   "rank_delta": 0,
-   "is_new": false,
-   "star_delta": null,
-   "star_delta_days": null
   },
   {
    "repo": "airmang/python-hwpx-automation",
@@ -422,8 +422,8 @@
    "name": "python-hwpx-automation",
    "owner": "airmang",
    "stars": 71,
-   "forks": 21,
-   "issues": 4,
+   "forks": 22,
+   "issues": 7,
    "language": "Python",
    "license": "Apache-2.0",
    "topics": [
@@ -456,7 +456,7 @@
    "rank": 9,
    "rank_delta": 0,
    "is_new": false,
-   "star_delta": 2,
+   "star_delta": 1,
    "star_delta_days": 7
   },
   {
@@ -557,7 +557,7 @@
    "rank": 11,
    "rank_delta": 0,
    "is_new": false,
-   "star_delta": 4,
+   "star_delta": 3,
    "star_delta_days": 7
   },
   {
@@ -593,7 +593,7 @@
    "homepage": "",
    "pushed_at": "2026-11-15",
    "created_at": "2026-03-13",
-   "days_idle": 18,
+   "days_idle": 19,
    "readme_len": 15283,
    "releases": 1,
    "install": "npx nworks",
@@ -672,7 +672,7 @@
    "owner": "ai-screams",
    "stars": 20,
    "forks": 5,
-   "issues": 9,
+   "issues": 10,
    "language": "Rust",
    "license": "Apache-2.0",
    "topics": [
@@ -690,7 +690,7 @@
    ],
    "gh_desc": "Rust library for programmatic control of Korean HWPX documents — Markdown→HWPX conversion, JSON   round-trip editing, MCP server for AI agents 🔥",
    "homepage": "https://ai-scream.ai/HwpForge/",
-   "pushed_at": "2026-12-04",
+   "pushed_at": "2026-12-05",
    "created_at": "2026-02-06",
    "days_idle": 0,
    "readme_len": 26326,
@@ -758,7 +758,7 @@
     "trust": 10.0
    },
    "rank": 15,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 1,
    "star_delta_days": 7
@@ -788,7 +788,7 @@
    "homepage": "https://school.gomdori.app",
    "pushed_at": "2026-12-03",
    "created_at": "2026-06-14",
-   "days_idle": 0,
+   "days_idle": 1,
    "readme_len": 13940,
    "releases": 0,
    "install": "",
@@ -800,7 +800,7 @@
     "trust": 5.0
    },
    "rank": 16,
-   "rank_delta": -1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 1,
    "star_delta_days": 7
@@ -966,7 +966,7 @@
    "homepage": "https://github.com/MarcoYou/open-esg-korea/releases/latest",
    "pushed_at": "2026-12-02",
    "created_at": "2026-04-11",
-   "days_idle": 1,
+   "days_idle": 2,
    "readme_len": 16880,
    "releases": 1,
    "install": "",
@@ -981,6 +981,54 @@
    "rank_delta": 0,
    "is_new": false,
    "star_delta": 1,
+   "star_delta_days": 7
+  },
+  {
+   "repo": "taxwoong/nts-tax-mcp",
+   "desc": "한국 세법·법령 통합 검색 MCP 서버 — 국세청·지방세·법제처의 심판례·판례·조문·부칙·별표와 하급심 판결을 Claude에서 도구 22개로 (Korean tax & law MCP server for Claude)",
+   "category": "🏦 Finance & Tax",
+   "source": "발굴",
+   "name": "nts-tax-mcp",
+   "owner": "taxwoong",
+   "stars": 8,
+   "forks": 11,
+   "issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "topics": [
+    "claude",
+    "claude-mcp",
+    "fastmcp",
+    "korea",
+    "korean",
+    "law",
+    "legal-research",
+    "mcp",
+    "model-context-protocol",
+    "nts",
+    "python",
+    "tax",
+    "tax-law"
+   ],
+   "gh_desc": "한국 세법·법령 통합 검색 MCP 서버 — 국세청·지방세·법제처의 심판례·판례·조문·부칙·별표와 하급심 판결을 Claude에서 도구 22개로 (Korean tax & law MCP server for Claude)",
+   "homepage": "",
+   "pushed_at": "2026-11-29",
+   "created_at": "2026-07-07",
+   "days_idle": 5,
+   "readme_len": 38834,
+   "releases": 1,
+   "install": "",
+   "score": {
+    "total": 69.5,
+    "popularity": 9.5,
+    "upkeep": 30.0,
+    "docs": 20.0,
+    "trust": 10.0
+   },
+   "rank": 21,
+   "rank_delta": 2,
+   "is_new": false,
+   "star_delta": 2,
    "star_delta_days": 7
   },
   {
@@ -1021,7 +1069,7 @@
    "homepage": "https://datasink.ing",
    "pushed_at": "2026-11-24",
    "created_at": "2026-08-26",
-   "days_idle": 10,
+   "days_idle": 11,
    "readme_len": 11480,
    "releases": 0,
    "install": "npx datasinking-mcp",
@@ -1032,8 +1080,8 @@
     "docs": 20.0,
     "trust": 5.0
    },
-   "rank": 21,
-   "rank_delta": 0,
+   "rank": 22,
+   "rank_delta": -1,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -1064,7 +1112,7 @@
    "homepage": "",
    "pushed_at": "2026-11-26",
    "created_at": "2025-04-08",
-   "days_idle": 7,
+   "days_idle": 8,
    "readme_len": 3491,
    "releases": 0,
    "install": "",
@@ -1075,58 +1123,10 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 22,
-   "rank_delta": 0,
+   "rank": 23,
+   "rank_delta": -1,
    "is_new": false,
    "star_delta": 1,
-   "star_delta_days": 7
-  },
-  {
-   "repo": "taxwoong/nts-tax-mcp",
-   "desc": "한국 세법·법령 통합 검색 MCP 서버 — 국세청·지방세·법제처의 심판례·판례·조문·부칙·별표와 하급심 판결을 Claude에서 도구 22개로 (Korean tax & law MCP server for Claude)",
-   "category": "🏦 Finance & Tax",
-   "source": "발굴",
-   "name": "nts-tax-mcp",
-   "owner": "taxwoong",
-   "stars": 6,
-   "forks": 10,
-   "issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "topics": [
-    "claude",
-    "claude-mcp",
-    "fastmcp",
-    "korea",
-    "korean",
-    "law",
-    "legal-research",
-    "mcp",
-    "model-context-protocol",
-    "nts",
-    "python",
-    "tax",
-    "tax-law"
-   ],
-   "gh_desc": "한국 세법·법령 통합 검색 MCP 서버 — 국세청·지방세·법제처의 심판례·판례·조문·부칙·별표와 하급심 판결을 Claude에서 도구 22개로 (Korean tax & law MCP server for Claude)",
-   "homepage": "",
-   "pushed_at": "2026-11-29",
-   "created_at": "2026-07-07",
-   "days_idle": 5,
-   "readme_len": 38834,
-   "releases": 1,
-   "install": "",
-   "score": {
-    "total": 68.5,
-    "popularity": 8.5,
-    "upkeep": 30.0,
-    "docs": 20.0,
-    "trust": 10.0
-   },
-   "rank": 23,
-   "rank_delta": 0,
-   "is_new": false,
-   "star_delta": 0,
    "star_delta_days": 7
   },
   {
@@ -1178,9 +1178,9 @@
    "topics": [],
    "gh_desc": "ALIO 자동 동기화 기반 KOICA 현행 규정 149개·약 6,400개 조문을 8개 원격 MCP 도구로 — Claude Desktop 등에서 자연어 검색·본문/별표 조회·인용 검증·상호참조·규정 정비 점검",
    "homepage": "",
-   "pushed_at": "2026-12-01",
+   "pushed_at": "2026-12-04",
    "created_at": "2026-05-11",
-   "days_idle": 3,
+   "days_idle": 0,
    "readme_len": 18940,
    "releases": 0,
    "install": "",
@@ -1398,7 +1398,7 @@
    "homepage": "",
    "pushed_at": "2026-12-03",
    "created_at": "2026-09-22",
-   "days_idle": 1,
+   "days_idle": 2,
    "readme_len": 24823,
    "releases": 1,
    "install": "docker",
@@ -1432,7 +1432,7 @@
    "homepage": "",
    "pushed_at": "2026-11-28",
    "created_at": "2025-04-12",
-   "days_idle": 5,
+   "days_idle": 6,
    "readme_len": 23112,
    "releases": 1,
    "install": "",
@@ -1444,7 +1444,7 @@
     "trust": 5.0
    },
    "rank": 31,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -1474,7 +1474,7 @@
    "homepage": "",
    "pushed_at": "2026-12-02",
    "created_at": "2026-10-07",
-   "days_idle": 1,
+   "days_idle": 2,
    "readme_len": 26941,
    "releases": 1,
    "install": "npx kakaotalk-mcp-korea",
@@ -1486,7 +1486,7 @@
     "trust": 10.0
    },
    "rank": 32,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -1525,7 +1525,7 @@
    "homepage": "https://pypi.org/project/tossinvest-mcp/",
    "pushed_at": "2026-12-01",
    "created_at": "2026-06-02",
-   "days_idle": 2,
+   "days_idle": 3,
    "readme_len": 16335,
    "releases": 1,
    "install": "uvx tossinvest-mcp",
@@ -1537,7 +1537,7 @@
     "trust": 10.0
    },
    "rank": 33,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -1592,7 +1592,7 @@
     "trust": 10.0
    },
    "rank": 34,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -1634,7 +1634,7 @@
    "homepage": "https://pypi.org/project/tistory-mcp/",
    "pushed_at": "2026-11-10",
    "created_at": "2026-10-27",
-   "days_idle": 24,
+   "days_idle": 25,
    "readme_len": 17901,
    "releases": 1,
    "install": "npx tistory-mcp",
@@ -1646,7 +1646,7 @@
     "trust": 10.0
    },
    "rank": 35,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -1680,7 +1680,7 @@
     "trust": 5.0
    },
    "rank": 36,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -1711,7 +1711,7 @@
    "homepage": "",
    "pushed_at": "2026-10-17",
    "created_at": "2026-06-02",
-   "days_idle": 47,
+   "days_idle": 48,
    "readme_len": 16629,
    "releases": 0,
    "install": "",
@@ -1723,7 +1723,7 @@
     "trust": 5.0
    },
    "rank": 37,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 2,
    "star_delta_days": 7
@@ -1778,7 +1778,7 @@
     "trust": 10.0
    },
    "rank": 38,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -1821,7 +1821,7 @@
    "pushed_at": "2026-12-04",
    "created_at": "2026-11-19",
    "days_idle": 0,
-   "readme_len": 38806,
+   "readme_len": 38878,
    "releases": 0,
    "install": "",
    "score": {
@@ -1832,7 +1832,7 @@
     "trust": 5.0
    },
    "rank": 39,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 2,
    "star_delta_days": 7
@@ -1863,7 +1863,7 @@
    "homepage": "",
    "pushed_at": "2026-10-16",
    "created_at": "2026-04-18",
-   "days_idle": 48,
+   "days_idle": 49,
    "readme_len": 19404,
    "releases": 1,
    "install": "",
@@ -1875,7 +1875,7 @@
     "trust": 10.0
    },
    "rank": 40,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 1,
    "star_delta_days": 7
@@ -1906,7 +1906,7 @@
    "homepage": "https://lawful.crow-tit.com",
    "pushed_at": "2026-12-01",
    "created_at": "2026-08-07",
-   "days_idle": 3,
+   "days_idle": 4,
    "readme_len": 8188,
    "releases": 0,
    "install": "",
@@ -1918,7 +1918,7 @@
     "trust": 5.0
    },
    "rank": 41,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -1965,7 +1965,7 @@
     "trust": 5.0
    },
    "rank": 42,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": null,
    "star_delta_days": null
@@ -1993,7 +1993,7 @@
    "homepage": "",
    "pushed_at": "2026-07-18",
    "created_at": "2026-02-13",
-   "days_idle": 138,
+   "days_idle": 139,
    "readme_len": 4527,
    "releases": 1,
    "install": "",
@@ -2005,7 +2005,7 @@
     "trust": 10.0
    },
    "rank": 43,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2044,7 +2044,7 @@
    "homepage": "https://pypi.org/project/ku-portal-mcp/",
    "pushed_at": "2026-10-03",
    "created_at": "2026-03-01",
-   "days_idle": 61,
+   "days_idle": 62,
    "readme_len": 14233,
    "releases": 1,
    "install": "uvx ku-portal-mcp",
@@ -2056,7 +2056,7 @@
     "trust": 10.0
    },
    "rank": 44,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2090,7 +2090,7 @@
     "trust": 10.0
    },
    "rank": 45,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2133,7 +2133,7 @@
    "homepage": "https://koreanpulse.dev",
    "pushed_at": "2026-12-03",
    "created_at": "2026-05-05",
-   "days_idle": 0,
+   "days_idle": 1,
    "readme_len": 30615,
    "releases": 0,
    "install": "pip koreanpulse",
@@ -2145,7 +2145,7 @@
     "trust": 5.0
    },
    "rank": 46,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2188,7 +2188,7 @@
     "trust": 5.0
    },
    "rank": 47,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2218,7 +2218,7 @@
    "homepage": "https://maskingtape-lilac.vercel.app",
    "pushed_at": "2026-11-01",
    "created_at": "2026-07-17",
-   "days_idle": 32,
+   "days_idle": 33,
    "readme_len": 23143,
    "releases": 1,
    "install": "pip maskingtape",
@@ -2230,7 +2230,7 @@
     "trust": 10.0
    },
    "rank": 48,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2264,7 +2264,7 @@
     "trust": 5.0
    },
    "rank": 49,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2286,7 +2286,7 @@
    "homepage": "",
    "pushed_at": "2026-11-12",
    "created_at": "2026-03-06",
-   "days_idle": 21,
+   "days_idle": 22,
    "readme_len": 20228,
    "releases": 0,
    "install": "",
@@ -2298,7 +2298,7 @@
     "trust": 5.0
    },
    "rank": 50,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2343,7 +2343,7 @@
     "trust": 5.0
    },
    "rank": 51,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2363,10 +2363,10 @@
    "topics": [],
    "gh_desc": "Korean Labor law",
    "homepage": "",
-   "pushed_at": "2026-11-23",
+   "pushed_at": "2026-12-05",
    "created_at": "2026-08-28",
-   "days_idle": 11,
-   "readme_len": 18700,
+   "days_idle": 0,
+   "readme_len": 19363,
    "releases": 0,
    "install": "",
    "score": {
@@ -2377,7 +2377,7 @@
     "trust": 5.0
    },
    "rank": 52,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2399,7 +2399,7 @@
    "homepage": "",
    "pushed_at": "2026-11-15",
    "created_at": "2026-11-14",
-   "days_idle": 18,
+   "days_idle": 19,
    "readme_len": 8507,
    "releases": 0,
    "install": "",
@@ -2411,7 +2411,7 @@
     "trust": 5.0
    },
    "rank": 53,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2424,7 +2424,7 @@
    "name": "korea-finance-mcp",
    "owner": "emceeKim",
    "stars": 58,
-   "forks": 8,
+   "forks": 9,
    "issues": 1,
    "language": "TypeScript",
    "license": "NOASSERTION",
@@ -2456,7 +2456,7 @@
     "trust": 10.0
    },
    "rank": 54,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2490,7 +2490,7 @@
     "trust": 5.0
    },
    "rank": 55,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2525,7 +2525,7 @@
    "homepage": "",
    "pushed_at": "2026-11-22",
    "created_at": "2026-10-08",
-   "days_idle": 11,
+   "days_idle": 12,
    "readme_len": 4405,
    "releases": 1,
    "install": "uvx budongsan-tax",
@@ -2537,7 +2537,7 @@
     "trust": 10.0
    },
    "rank": 56,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2570,7 +2570,7 @@
    "homepage": "",
    "pushed_at": "2026-11-20",
    "created_at": "2026-08-27",
-   "days_idle": 13,
+   "days_idle": 14,
    "readme_len": 6170,
    "releases": 1,
    "install": "",
@@ -2582,7 +2582,7 @@
     "trust": 10.0
    },
    "rank": 57,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": null,
    "star_delta_days": null
@@ -2616,7 +2616,7 @@
     "trust": 5.0
    },
    "rank": 58,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": -1,
    "star_delta_days": 7
@@ -2667,7 +2667,7 @@
     "trust": 10.0
    },
    "rank": 59,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2696,7 +2696,7 @@
    "homepage": "",
    "pushed_at": "2026-11-05",
    "created_at": "2026-11-04",
-   "days_idle": 28,
+   "days_idle": 29,
    "readme_len": 3561,
    "releases": 0,
    "install": "",
@@ -2708,7 +2708,7 @@
     "trust": 5.0
    },
    "rank": 60,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2763,7 +2763,7 @@
     "trust": 10.0
    },
    "rank": 61,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2808,7 +2808,7 @@
     "trust": 10.0
    },
    "rank": 62,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2830,7 +2830,7 @@
    "homepage": "https://korean-bill-debate-mcp.vercel.app",
    "pushed_at": "2026-08-24",
    "created_at": "2026-07-12",
-   "days_idle": 101,
+   "days_idle": 102,
    "readme_len": 13403,
    "releases": 1,
    "install": "",
@@ -2842,7 +2842,7 @@
     "trust": 10.0
    },
    "rank": 63,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2876,7 +2876,7 @@
    "homepage": "https://speciai.kr/services",
    "pushed_at": "2026-08-29",
    "created_at": "2026-04-22",
-   "days_idle": 96,
+   "days_idle": 97,
    "readme_len": 9930,
    "releases": 0,
    "install": "",
@@ -2888,7 +2888,7 @@
     "trust": 5.0
    },
    "rank": 64,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 1,
    "star_delta_days": 7
@@ -2935,7 +2935,7 @@
     "trust": 0.0
    },
    "rank": 65,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -2969,7 +2969,7 @@
     "trust": 0.0
    },
    "rank": 66,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3013,7 +3013,7 @@
     "trust": 10.0
    },
    "rank": 67,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3047,7 +3047,7 @@
     "trust": 0.0
    },
    "rank": 68,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3076,7 +3076,7 @@
    "homepage": "",
    "pushed_at": "2026-08-05",
    "created_at": "2026-07-19",
-   "days_idle": 120,
+   "days_idle": 121,
    "readme_len": 8547,
    "releases": 1,
    "install": "",
@@ -3088,10 +3088,99 @@
     "trust": 10.0
    },
    "rank": 69,
-   "rank_delta": 1,
+   "rank_delta": 0,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
+  },
+  {
+   "repo": "SongT-50/korean-news-mcp",
+   "desc": "한국 뉴스 + 글로벌 AI/테크 뉴스를 AI에게 연결하는 MCP 서버 — API 키 불필요, 무료",
+   "category": "🔎 Search & Trends",
+   "source": "발굴",
+   "name": "korean-news-mcp",
+   "owner": "SongT-50",
+   "stars": 2,
+   "forks": 0,
+   "issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "topics": [
+    "ai-news",
+    "claude",
+    "korea",
+    "korean",
+    "mcp",
+    "mcp-server",
+    "news",
+    "rss",
+    "tech-news"
+   ],
+   "gh_desc": "한국 뉴스 + 글로벌 AI/테크 뉴스를 AI에게 연결하는 MCP 서버 — API 키 불필요, 무료",
+   "homepage": "",
+   "pushed_at": "2026-11-08",
+   "created_at": "2026-03-05",
+   "days_idle": 26,
+   "readme_len": 3515,
+   "releases": 0,
+   "install": "",
+   "score": {
+    "total": 53.8,
+    "popularity": 4.8,
+    "upkeep": 30.0,
+    "docs": 14.0,
+    "trust": 5.0
+   },
+   "rank": 70,
+   "rank_delta": null,
+   "is_new": true,
+   "star_delta": null,
+   "star_delta_days": null
+  },
+  {
+   "repo": "SongT-50/korean-public-data-mcp",
+   "desc": "한국 공공데이터 5개를 AI에게 연결하는 MCP 서버 — 날씨, 부동산 실거래가, 대기질, 경제통계, 사업자조회",
+   "category": "📊 Public Data",
+   "source": "발굴",
+   "name": "korean-public-data-mcp",
+   "owner": "SongT-50",
+   "stars": 2,
+   "forks": 0,
+   "issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "topics": [
+    "ai",
+    "air-quality",
+    "claude",
+    "economics",
+    "korea",
+    "mcp",
+    "mcp-server",
+    "public-data",
+    "real-estate",
+    "weather"
+   ],
+   "gh_desc": "한국 공공데이터 5개를 AI에게 연결하는 MCP 서버 — 날씨, 부동산 실거래가, 대기질, 경제통계, 사업자조회",
+   "homepage": "",
+   "pushed_at": "2026-11-08",
+   "created_at": "2026-03-05",
+   "days_idle": 26,
+   "readme_len": 5877,
+   "releases": 0,
+   "install": "",
+   "score": {
+    "total": 53.8,
+    "popularity": 4.8,
+    "upkeep": 30.0,
+    "docs": 14.0,
+    "trust": 5.0
+   },
+   "rank": 71,
+   "rank_delta": null,
+   "is_new": true,
+   "star_delta": null,
+   "star_delta_days": null
   },
   {
    "repo": "Mrbaeksang/korea-stock-analyzer-mcp",
@@ -3124,7 +3213,7 @@
    "homepage": "",
    "pushed_at": "2026-09-30",
    "created_at": "2025-09-03",
-   "days_idle": 64,
+   "days_idle": 65,
    "readme_len": 4475,
    "releases": 0,
    "install": "",
@@ -3135,8 +3224,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 70,
-   "rank_delta": 1,
+   "rank": 72,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3158,7 +3247,7 @@
    "homepage": "",
    "pushed_at": "2026-11-17",
    "created_at": "2026-11-17",
-   "days_idle": 16,
+   "days_idle": 17,
    "readme_len": 2831,
    "releases": 1,
    "install": "",
@@ -3169,8 +3258,8 @@
     "docs": 8.0,
     "trust": 10.0
    },
-   "rank": 71,
-   "rank_delta": 1,
+   "rank": 73,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3192,7 +3281,7 @@
    "homepage": "",
    "pushed_at": "2025-09-16",
    "created_at": "2025-08-28",
-   "days_idle": 443,
+   "days_idle": 444,
    "readme_len": 9359,
    "releases": 0,
    "install": "",
@@ -3203,8 +3292,8 @@
     "docs": 20.0,
     "trust": 5.0
    },
-   "rank": 72,
-   "rank_delta": 1,
+   "rank": 74,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3255,8 +3344,8 @@
     "docs": 20.0,
     "trust": 5.0
    },
-   "rank": 73,
-   "rank_delta": 1,
+   "rank": 75,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3278,7 +3367,7 @@
    "homepage": "",
    "pushed_at": "2026-10-18",
    "created_at": "2026-10-18",
-   "days_idle": 46,
+   "days_idle": 47,
    "readme_len": 8570,
    "releases": 0,
    "install": "",
@@ -3289,8 +3378,8 @@
     "docs": 20.0,
     "trust": 5.0
    },
-   "rank": 74,
-   "rank_delta": 1,
+   "rank": 76,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3323,8 +3412,8 @@
     "docs": 14.0,
     "trust": 0.0
    },
-   "rank": 75,
-   "rank_delta": 1,
+   "rank": 77,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3362,8 +3451,8 @@
     "docs": 20.0,
     "trust": 5.0
    },
-   "rank": 76,
-   "rank_delta": 1,
+   "rank": 78,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 1,
    "star_delta_days": 7
@@ -3406,8 +3495,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 77,
-   "rank_delta": 1,
+   "rank": 79,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3436,7 +3525,7 @@
    "homepage": "",
    "pushed_at": "2026-08-27",
    "created_at": "2026-07-28",
-   "days_idle": 99,
+   "days_idle": 100,
    "readme_len": 9418,
    "releases": 0,
    "install": "npx korean-elementary-learning-map-mcp",
@@ -3447,8 +3536,8 @@
     "docs": 20.0,
     "trust": 5.0
    },
-   "rank": 78,
-   "rank_delta": 2,
+   "rank": 80,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3481,7 +3570,7 @@
    "homepage": "",
    "pushed_at": "2026-11-30",
    "created_at": "2026-01-11",
-   "days_idle": 4,
+   "days_idle": 5,
    "readme_len": 2982,
    "releases": 0,
    "install": "",
@@ -3492,8 +3581,8 @@
     "docs": 8.0,
     "trust": 5.0
    },
-   "rank": 79,
-   "rank_delta": 2,
+   "rank": 81,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3526,8 +3615,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 80,
-   "rank_delta": 2,
+   "rank": 82,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3560,7 +3649,7 @@
    "homepage": "https://work.00data.kr/ai/mcp",
    "pushed_at": "2026-10-24",
    "created_at": "2026-10-24",
-   "days_idle": 40,
+   "days_idle": 41,
    "readme_len": 3720,
    "releases": 1,
    "install": "",
@@ -3571,9 +3660,9 @@
     "docs": 14.0,
     "trust": 10.0
    },
-   "rank": 81,
-   "rank_delta": null,
-   "is_new": true,
+   "rank": 83,
+   "rank_delta": -2,
+   "is_new": false,
    "star_delta": null,
    "star_delta_days": null
   },
@@ -3594,7 +3683,7 @@
    "homepage": "",
    "pushed_at": "2026-06-22",
    "created_at": "2025-10-06",
-   "days_idle": 164,
+   "days_idle": 165,
    "readme_len": 9247,
    "releases": 1,
    "install": "npx bible-ko-mcp",
@@ -3605,8 +3694,8 @@
     "docs": 20.0,
     "trust": 10.0
    },
-   "rank": 82,
-   "rank_delta": 1,
+   "rank": 84,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3639,8 +3728,8 @@
     "docs": 8.0,
     "trust": 5.0
    },
-   "rank": 83,
-   "rank_delta": 1,
+   "rank": 85,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3673,8 +3762,8 @@
     "docs": 20.0,
     "trust": 10.0
    },
-   "rank": 84,
-   "rank_delta": 1,
+   "rank": 86,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3696,7 +3785,7 @@
    "homepage": "",
    "pushed_at": "2026-06-11",
    "created_at": "2026-04-27",
-   "days_idle": 175,
+   "days_idle": 176,
    "readme_len": 17826,
    "releases": 0,
    "install": "",
@@ -3707,8 +3796,8 @@
     "docs": 20.0,
     "trust": 0.0
    },
-   "rank": 85,
-   "rank_delta": 1,
+   "rank": 87,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 1,
    "star_delta_days": 7
@@ -3730,7 +3819,7 @@
    "homepage": "",
    "pushed_at": "2026-06-15",
    "created_at": "2025-04-11",
-   "days_idle": 171,
+   "days_idle": 172,
    "readme_len": 7551,
    "releases": 0,
    "install": "",
@@ -3741,8 +3830,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 86,
-   "rank_delta": 1,
+   "rank": 88,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3773,7 +3862,7 @@
    "homepage": "https://human-proofreader-mcp.toy.x.upstage.ai",
    "pushed_at": "2026-10-27",
    "created_at": "2026-08-23",
-   "days_idle": 38,
+   "days_idle": 39,
    "readme_len": 6191,
    "releases": 0,
    "install": "",
@@ -3784,8 +3873,8 @@
     "docs": 14.0,
     "trust": 0.0
    },
-   "rank": 87,
-   "rank_delta": 1,
+   "rank": 89,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3837,8 +3926,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 88,
-   "rank_delta": 1,
+   "rank": 90,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3882,10 +3971,54 @@
     "docs": 20.0,
     "trust": 10.0
    },
-   "rank": 89,
-   "rank_delta": 1,
+   "rank": 91,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
+   "star_delta_days": 7
+  },
+  {
+   "repo": "minsooparkk/korea-tax-law-mcp",
+   "desc": "한국 세법 그래프 DB MCP 서버 — 택스닥터(TaxDoctor)의 현행 세법 조문·판례·심판례·해석례를 AI에 연결 (의존성 0, Streamable HTTP)",
+   "category": "📜 Legal & Government",
+   "source": "발굴",
+   "name": "korea-tax-law-mcp",
+   "owner": "minsooparkk",
+   "stars": 3,
+   "forks": 2,
+   "issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "topics": [
+    "ai",
+    "korea",
+    "law",
+    "llm",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "neo4j",
+    "tax"
+   ],
+   "gh_desc": "한국 세법 그래프 DB MCP 서버 — 택스닥터(TaxDoctor)의 현행 세법 조문·판례·심판례·해석례를 AI에 연결 (의존성 0, Streamable HTTP)",
+   "homepage": "https://taxdoctorai.com/",
+   "pushed_at": "2026-11-01",
+   "created_at": "2026-08-30",
+   "days_idle": 33,
+   "readme_len": 3935,
+   "releases": 0,
+   "install": "",
+   "score": {
+    "total": 45.0,
+    "popularity": 6.0,
+    "upkeep": 20.0,
+    "docs": 14.0,
+    "trust": 5.0
+   },
+   "rank": 92,
+   "rank_delta": 1,
+   "is_new": false,
+   "star_delta": 1,
    "star_delta_days": 7
   },
   {
@@ -3905,7 +4038,7 @@
    "homepage": "",
    "pushed_at": "2026-09-17",
    "created_at": "2026-04-28",
-   "days_idle": 78,
+   "days_idle": 79,
    "readme_len": 3324,
    "releases": 0,
    "install": "",
@@ -3916,8 +4049,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 90,
-   "rank_delta": 1,
+   "rank": 93,
+   "rank_delta": -3,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3957,8 +4090,8 @@
     "docs": 8.0,
     "trust": 5.0
    },
-   "rank": 91,
-   "rank_delta": 1,
+   "rank": 94,
+   "rank_delta": -3,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -3996,52 +4129,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 92,
-   "rank_delta": 1,
-   "is_new": false,
-   "star_delta": 0,
-   "star_delta_days": 7
-  },
-  {
-   "repo": "minsooparkk/korea-tax-law-mcp",
-   "desc": "한국 세법 그래프 DB MCP 서버 — 택스닥터(TaxDoctor)의 현행 세법 조문·판례·심판례·해석례를 AI에 연결 (의존성 0, Streamable HTTP)",
-   "category": "📜 Legal & Government",
-   "source": "발굴",
-   "name": "korea-tax-law-mcp",
-   "owner": "minsooparkk",
-   "stars": 2,
-   "forks": 2,
-   "issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "topics": [
-    "ai",
-    "korea",
-    "law",
-    "llm",
-    "mcp",
-    "mcp-server",
-    "model-context-protocol",
-    "neo4j",
-    "tax"
-   ],
-   "gh_desc": "한국 세법 그래프 DB MCP 서버 — 택스닥터(TaxDoctor)의 현행 세법 조문·판례·심판례·해석례를 AI에 연결 (의존성 0, Streamable HTTP)",
-   "homepage": "https://taxdoctorai.com/",
-   "pushed_at": "2026-11-01",
-   "created_at": "2026-08-30",
-   "days_idle": 32,
-   "readme_len": 3935,
-   "releases": 0,
-   "install": "",
-   "score": {
-    "total": 43.8,
-    "popularity": 4.8,
-    "upkeep": 20.0,
-    "docs": 14.0,
-    "trust": 5.0
-   },
-   "rank": 93,
-   "rank_delta": 1,
+   "rank": 95,
+   "rank_delta": -3,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4078,7 +4167,7 @@
    "homepage": "",
    "pushed_at": "2026-02-19",
    "created_at": "2026-02-18",
-   "days_idle": 288,
+   "days_idle": 289,
    "readme_len": 9633,
    "releases": 0,
    "install": "",
@@ -4089,8 +4178,8 @@
     "docs": 20.0,
     "trust": 5.0
    },
-   "rank": 94,
-   "rank_delta": 1,
+   "rank": 96,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4123,8 +4212,8 @@
     "docs": 14.0,
     "trust": 10.0
    },
-   "rank": 95,
-   "rank_delta": 1,
+   "rank": 97,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4166,8 +4255,8 @@
     "docs": 20.0,
     "trust": 5.0
    },
-   "rank": 96,
-   "rank_delta": -17,
+   "rank": 98,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4200,8 +4289,8 @@
     "docs": 20.0,
     "trust": 5.0
    },
-   "rank": 97,
-   "rank_delta": 0,
+   "rank": 99,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4223,7 +4312,7 @@
    "homepage": "",
    "pushed_at": "2026-07-09",
    "created_at": "2026-07-01",
-   "days_idle": 148,
+   "days_idle": 149,
    "readme_len": 35803,
    "releases": 0,
    "install": "",
@@ -4234,8 +4323,8 @@
     "docs": 20.0,
     "trust": 5.0
    },
-   "rank": 98,
-   "rank_delta": 0,
+   "rank": 100,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4268,8 +4357,8 @@
     "docs": 20.0,
     "trust": 5.0
    },
-   "rank": 99,
-   "rank_delta": 0,
+   "rank": 101,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4302,8 +4391,8 @@
     "docs": 20.0,
     "trust": 5.0
    },
-   "rank": 100,
-   "rank_delta": 0,
+   "rank": 102,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4336,8 +4425,8 @@
     "docs": 20.0,
     "trust": 10.0
    },
-   "rank": 101,
-   "rank_delta": 0,
+   "rank": 103,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4359,7 +4448,7 @@
    "homepage": "",
    "pushed_at": "2026-04-03",
    "created_at": "2026-04-03",
-   "days_idle": 245,
+   "days_idle": 246,
    "readme_len": 9685,
    "releases": 0,
    "install": "",
@@ -4370,8 +4459,8 @@
     "docs": 20.0,
     "trust": 0.0
    },
-   "rank": 102,
-   "rank_delta": 0,
+   "rank": 104,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4405,7 +4494,7 @@
    "homepage": "",
    "pushed_at": "2026-09-30",
    "created_at": "2026-08-19",
-   "days_idle": 64,
+   "days_idle": 65,
    "readme_len": 2665,
    "releases": 0,
    "install": "",
@@ -4416,8 +4505,8 @@
     "docs": 8.0,
     "trust": 5.0
    },
-   "rank": 103,
-   "rank_delta": 0,
+   "rank": 105,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4450,8 +4539,8 @@
     "docs": 14.0,
     "trust": 0.0
    },
-   "rank": 104,
-   "rank_delta": 0,
+   "rank": 106,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4490,8 +4579,8 @@
     "docs": 14.0,
     "trust": 10.0
    },
-   "rank": 105,
-   "rank_delta": 0,
+   "rank": 107,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4524,8 +4613,8 @@
     "docs": 14.0,
     "trust": 10.0
    },
-   "rank": 106,
-   "rank_delta": 0,
+   "rank": 108,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 1,
    "star_delta_days": 7
@@ -4547,7 +4636,7 @@
    "homepage": "",
    "pushed_at": "2025-12-18",
    "created_at": "2025-12-12",
-   "days_idle": 350,
+   "days_idle": 351,
    "readme_len": 16083,
    "releases": 0,
    "install": "",
@@ -4558,8 +4647,8 @@
     "docs": 20.0,
     "trust": 5.0
    },
-   "rank": 107,
-   "rank_delta": 0,
+   "rank": 109,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4603,8 +4692,8 @@
     "docs": 8.0,
     "trust": 10.0
    },
-   "rank": 108,
-   "rank_delta": 0,
+   "rank": 110,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4637,8 +4726,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 109,
-   "rank_delta": 0,
+   "rank": 111,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4671,8 +4760,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 110,
-   "rank_delta": 0,
+   "rank": 112,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4704,7 +4793,7 @@
    "homepage": "",
    "pushed_at": "2026-06-22",
    "created_at": "2026-06-22",
-   "days_idle": 164,
+   "days_idle": 165,
    "readme_len": 4411,
    "releases": 0,
    "install": "",
@@ -4715,8 +4804,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 111,
-   "rank_delta": 0,
+   "rank": 113,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4745,7 +4834,7 @@
    "homepage": "",
    "pushed_at": "2026-06-23",
    "created_at": "2026-06-22",
-   "days_idle": 164,
+   "days_idle": 165,
    "readme_len": 7670,
    "releases": 0,
    "install": "",
@@ -4756,8 +4845,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 112,
-   "rank_delta": 0,
+   "rank": 114,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4779,7 +4868,7 @@
    "homepage": "https://korea-onegov-mcp.vercel.app",
    "pushed_at": "2026-07-27",
    "created_at": "2026-07-27",
-   "days_idle": 129,
+   "days_idle": 130,
    "readme_len": 5492,
    "releases": 0,
    "install": "",
@@ -4790,8 +4879,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 113,
-   "rank_delta": 0,
+   "rank": 115,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4813,7 +4902,7 @@
    "homepage": "",
    "pushed_at": "2026-05-16",
    "created_at": "2026-04-23",
-   "days_idle": 201,
+   "days_idle": 202,
    "readme_len": 9050,
    "releases": 0,
    "install": "",
@@ -4824,8 +4913,8 @@
     "docs": 20.0,
     "trust": 5.0
    },
-   "rank": 114,
-   "rank_delta": 0,
+   "rank": 116,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4858,7 +4947,7 @@
    "homepage": "https://www.npmjs.com/package/@soehd0889/tossinvest-mcp",
    "pushed_at": "2026-09-01",
    "created_at": "2026-08-12",
-   "days_idle": 93,
+   "days_idle": 94,
    "readme_len": 2813,
    "releases": 1,
    "install": "",
@@ -4869,8 +4958,8 @@
     "docs": 8.0,
     "trust": 10.0
    },
-   "rank": 115,
-   "rank_delta": 0,
+   "rank": 117,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4903,8 +4992,8 @@
     "docs": 14.0,
     "trust": 10.0
    },
-   "rank": 116,
-   "rank_delta": 0,
+   "rank": 118,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4941,8 +5030,8 @@
     "docs": 8.0,
     "trust": 5.0
    },
-   "rank": 117,
-   "rank_delta": 0,
+   "rank": 119,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -4975,8 +5064,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 118,
-   "rank_delta": 0,
+   "rank": 120,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5019,8 +5108,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 119,
-   "rank_delta": 0,
+   "rank": 121,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5042,7 +5131,7 @@
    "homepage": "",
    "pushed_at": "2026-04-23",
    "created_at": "2026-04-22",
-   "days_idle": 224,
+   "days_idle": 225,
    "readme_len": 4166,
    "releases": 0,
    "install": "",
@@ -5053,8 +5142,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 120,
-   "rank_delta": 0,
+   "rank": 122,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5094,8 +5183,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 121,
-   "rank_delta": 0,
+   "rank": 123,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5126,7 +5215,7 @@
    "homepage": "",
    "pushed_at": "2026-09-01",
    "created_at": "2025-08-22",
-   "days_idle": 93,
+   "days_idle": 94,
    "readme_len": 3476,
    "releases": 0,
    "install": "docker",
@@ -5137,8 +5226,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 122,
-   "rank_delta": 0,
+   "rank": 124,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5171,8 +5260,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 123,
-   "rank_delta": 0,
+   "rank": 125,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5205,8 +5294,8 @@
     "docs": 20.0,
     "trust": 5.0
    },
-   "rank": 124,
-   "rank_delta": 0,
+   "rank": 126,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5239,8 +5328,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 125,
-   "rank_delta": 0,
+   "rank": 127,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5262,7 +5351,7 @@
    "homepage": "",
    "pushed_at": "2025-12-16",
    "created_at": "2025-12-16",
-   "days_idle": 352,
+   "days_idle": 353,
    "readme_len": 4857,
    "releases": 0,
    "install": "",
@@ -5273,8 +5362,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 126,
-   "rank_delta": 0,
+   "rank": 128,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5307,8 +5396,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 127,
-   "rank_delta": 0,
+   "rank": 129,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5330,7 +5419,7 @@
    "homepage": "",
    "pushed_at": "2025-06-22",
    "created_at": "2025-05-20",
-   "days_idle": 529,
+   "days_idle": 530,
    "readme_len": 3884,
    "releases": 0,
    "install": "",
@@ -5341,8 +5430,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 128,
-   "rank_delta": 0,
+   "rank": 130,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5364,7 +5453,7 @@
    "homepage": "https://vivory.app",
    "pushed_at": "2026-10-22",
    "created_at": "2026-04-28",
-   "days_idle": 42,
+   "days_idle": 43,
    "readme_len": 1386,
    "releases": 0,
    "install": "",
@@ -5375,8 +5464,8 @@
     "docs": 8.0,
     "trust": 0.0
    },
-   "rank": 129,
-   "rank_delta": 0,
+   "rank": 131,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5398,7 +5487,7 @@
    "homepage": "",
    "pushed_at": "2025-07-07",
    "created_at": "2025-07-07",
-   "days_idle": 514,
+   "days_idle": 515,
    "readme_len": 2820,
    "releases": 1,
    "install": "",
@@ -5409,8 +5498,8 @@
     "docs": 8.0,
     "trust": 5.0
    },
-   "rank": 130,
-   "rank_delta": 0,
+   "rank": 132,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5443,8 +5532,8 @@
     "docs": 14.0,
     "trust": 0.0
    },
-   "rank": 131,
-   "rank_delta": 0,
+   "rank": 133,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5469,7 +5558,7 @@
    "homepage": "https://mcp.so/server/mcp-korean-spell/winterjung",
    "pushed_at": "2025-04-15",
    "created_at": "2025-04-06",
-   "days_idle": 597,
+   "days_idle": 598,
    "readme_len": 1276,
    "releases": 0,
    "install": "",
@@ -5480,8 +5569,8 @@
     "docs": 8.0,
     "trust": 5.0
    },
-   "rank": 132,
-   "rank_delta": 0,
+   "rank": 134,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5514,8 +5603,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 133,
-   "rank_delta": 0,
+   "rank": 135,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5551,8 +5640,8 @@
     "docs": 8.0,
     "trust": 5.0
    },
-   "rank": 134,
-   "rank_delta": 0,
+   "rank": 136,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5599,8 +5688,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 135,
-   "rank_delta": 0,
+   "rank": 137,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5633,8 +5722,8 @@
     "docs": 8.0,
     "trust": 5.0
    },
-   "rank": 136,
-   "rank_delta": 0,
+   "rank": 138,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5656,7 +5745,7 @@
    "homepage": "",
    "pushed_at": "2026-02-22",
    "created_at": "2025-04-07",
-   "days_idle": 285,
+   "days_idle": 286,
    "readme_len": 2981,
    "releases": 0,
    "install": "",
@@ -5667,8 +5756,8 @@
     "docs": 8.0,
     "trust": 0.0
    },
-   "rank": 137,
-   "rank_delta": 0,
+   "rank": 139,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5701,8 +5790,8 @@
     "docs": 8.0,
     "trust": 5.0
    },
-   "rank": 138,
-   "rank_delta": 3,
+   "rank": 140,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 1,
    "star_delta_days": 7
@@ -5724,7 +5813,7 @@
    "homepage": "",
    "pushed_at": "2026-05-13",
    "created_at": "2026-05-04",
-   "days_idle": 204,
+   "days_idle": 205,
    "readme_len": 5039,
    "releases": 0,
    "install": "",
@@ -5735,8 +5824,8 @@
     "docs": 14.0,
     "trust": 5.0
    },
-   "rank": 139,
-   "rank_delta": -1,
+   "rank": 141,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5769,8 +5858,8 @@
     "docs": 8.0,
     "trust": 5.0
    },
-   "rank": 140,
-   "rank_delta": -1,
+   "rank": 142,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5796,7 +5885,7 @@
    "homepage": "",
    "pushed_at": "2025-06-22",
    "created_at": "2025-04-27",
-   "days_idle": 530,
+   "days_idle": 531,
    "readme_len": 1909,
    "releases": 1,
    "install": "",
@@ -5807,8 +5896,8 @@
     "docs": 8.0,
     "trust": 10.0
    },
-   "rank": 141,
-   "rank_delta": -1,
+   "rank": 143,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5832,7 +5921,7 @@
    "homepage": "",
    "pushed_at": "2025-08-02",
    "created_at": "2025-07-20",
-   "days_idle": 488,
+   "days_idle": 489,
    "readme_len": 7655,
    "releases": 0,
    "install": "npx k-mfds-fooddb-mcp-server",
@@ -5843,8 +5932,8 @@
     "docs": 14.0,
     "trust": 0.0
    },
-   "rank": 142,
-   "rank_delta": 0,
+   "rank": 144,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5877,8 +5966,8 @@
     "docs": 14.0,
     "trust": 0.0
    },
-   "rank": 143,
-   "rank_delta": 0,
+   "rank": 145,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5900,7 +5989,7 @@
    "homepage": "",
    "pushed_at": "2026-05-17",
    "created_at": "2026-04-27",
-   "days_idle": 200,
+   "days_idle": 201,
    "readme_len": 4316,
    "releases": 0,
    "install": "",
@@ -5911,8 +6000,8 @@
     "docs": 14.0,
     "trust": 0.0
    },
-   "rank": 144,
-   "rank_delta": 0,
+   "rank": 146,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5945,8 +6034,8 @@
     "docs": 8.0,
     "trust": 5.0
    },
-   "rank": 145,
-   "rank_delta": 0,
+   "rank": 147,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -5968,7 +6057,7 @@
    "homepage": "",
    "pushed_at": "2025-05-07",
    "created_at": "2025-04-23",
-   "days_idle": 575,
+   "days_idle": 576,
    "readme_len": 1527,
    "releases": 0,
    "install": "",
@@ -5979,8 +6068,8 @@
     "docs": 8.0,
     "trust": 5.0
    },
-   "rank": 146,
-   "rank_delta": 0,
+   "rank": 148,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -6013,7 +6102,7 @@
    "homepage": "",
    "pushed_at": "2026-04-20",
    "created_at": "2026-04-20",
-   "days_idle": 227,
+   "days_idle": 228,
    "readme_len": 939,
    "releases": 0,
    "install": "",
@@ -6024,8 +6113,8 @@
     "docs": 3.0,
     "trust": 5.0
    },
-   "rank": 147,
-   "rank_delta": 0,
+   "rank": 149,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -6058,8 +6147,8 @@
     "docs": 8.0,
     "trust": 0.0
    },
-   "rank": 148,
-   "rank_delta": 0,
+   "rank": 150,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -6081,7 +6170,7 @@
    "homepage": "",
    "pushed_at": "2025-04-09",
    "created_at": "2025-04-08",
-   "days_idle": 604,
+   "days_idle": 605,
    "readme_len": 2154,
    "releases": 0,
    "install": "",
@@ -6092,8 +6181,8 @@
     "docs": 8.0,
     "trust": 0.0
    },
-   "rank": 149,
-   "rank_delta": 0,
+   "rank": 151,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -6115,7 +6204,7 @@
    "homepage": "",
    "pushed_at": "2025-08-02",
    "created_at": "2025-08-02",
-   "days_idle": 488,
+   "days_idle": 489,
    "readme_len": 5785,
    "releases": 0,
    "install": "npx k-targo-subway-mcp-server",
@@ -6126,8 +6215,8 @@
     "docs": 14.0,
     "trust": 0.0
    },
-   "rank": 150,
-   "rank_delta": 0,
+   "rank": 152,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -6160,8 +6249,8 @@
     "docs": 8.0,
     "trust": 5.0
    },
-   "rank": 151,
-   "rank_delta": 0,
+   "rank": 153,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -6194,8 +6283,8 @@
     "docs": 8.0,
     "trust": 0.0
    },
-   "rank": 152,
-   "rank_delta": 0,
+   "rank": 154,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -6217,7 +6306,7 @@
    "homepage": "",
    "pushed_at": "2025-04-05",
    "created_at": "2025-04-05",
-   "days_idle": 607,
+   "days_idle": 608,
    "readme_len": 2469,
    "releases": 0,
    "install": "",
@@ -6228,8 +6317,8 @@
     "docs": 8.0,
     "trust": 0.0
    },
-   "rank": 153,
-   "rank_delta": 0,
+   "rank": 155,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -6251,7 +6340,7 @@
    "homepage": "",
    "pushed_at": "2026-02-09",
    "created_at": "2026-01-24",
-   "days_idle": 297,
+   "days_idle": 298,
    "readme_len": 2190,
    "releases": 0,
    "install": "pip dooray-mcp",
@@ -6262,8 +6351,8 @@
     "docs": 8.0,
     "trust": 0.0
    },
-   "rank": 154,
-   "rank_delta": 0,
+   "rank": 156,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -6296,8 +6385,8 @@
     "docs": 0.0,
     "trust": 0.0
    },
-   "rank": 155,
-   "rank_delta": 0,
+   "rank": 157,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -6319,7 +6408,7 @@
    "homepage": "",
    "pushed_at": "2025-04-16",
    "created_at": "2025-03-28",
-   "days_idle": 596,
+   "days_idle": 597,
    "readme_len": 1191,
    "releases": 0,
    "install": "",
@@ -6330,8 +6419,8 @@
     "docs": 8.0,
     "trust": 0.0
    },
-   "rank": 156,
-   "rank_delta": 0,
+   "rank": 158,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -6353,7 +6442,7 @@
    "homepage": "",
    "pushed_at": "2025-04-10",
    "created_at": "2025-04-09",
-   "days_idle": 603,
+   "days_idle": 604,
    "readme_len": 764,
    "releases": 0,
    "install": "",
@@ -6364,8 +6453,8 @@
     "docs": 3.0,
     "trust": 0.0
    },
-   "rank": 157,
-   "rank_delta": 0,
+   "rank": 159,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -6398,8 +6487,8 @@
     "docs": 3.0,
     "trust": 0.0
    },
-   "rank": 158,
-   "rank_delta": 0,
+   "rank": 160,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
@@ -6432,8 +6521,8 @@
     "docs": 3.0,
     "trust": 0.0
    },
-   "rank": 159,
-   "rank_delta": 0,
+   "rank": 161,
+   "rank_delta": -2,
    "is_new": false,
    "star_delta": 0,
    "star_delta_days": 7
