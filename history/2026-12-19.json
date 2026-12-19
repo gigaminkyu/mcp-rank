@@ -3,12 +3,12 @@
  "servers": {
   "chrisryugj/kordoc": {
    "rank": 1,
-   "stars": 3357,
+   "stars": 3360,
    "score": 95.3
   },
   "chrisryugj/korean-law-mcp": {
    "rank": 2,
-   "stars": 3020,
+   "stars": 3016,
    "score": 94.8
   },
   "xang1234/stock-screener": {
@@ -23,13 +23,13 @@
   },
   "Kiwoom-Securities/Kiwoom-REST-API": {
    "rank": 5,
-   "stars": 205,
-   "score": 83.1
+   "stars": 206,
+   "score": 83.2
   },
   "jjlabsio/korea-stock-mcp": {
    "rank": 6,
-   "stars": 200,
-   "score": 83.0
+   "stars": 201,
+   "score": 83.1
   },
   "treesoop/hwp-mcp": {
    "rank": 7,
@@ -66,235 +66,235 @@
    "stars": 42,
    "score": 76.3
   },
-  "UpstageAI/korean-report-hwpx": {
+  "seunggabi/agent-kakao": {
    "rank": 14,
+   "stars": 34,
+   "score": 75.4
+  },
+  "UpstageAI/korean-report-hwpx": {
+   "rank": 15,
    "stars": 26,
    "score": 74.3
   },
   "ai-screams/HwpForge": {
-   "rank": 15,
+   "rank": 16,
    "stars": 20,
    "score": 73.2
   },
   "chrisryugj/schoolinfo-mcp": {
-   "rank": 16,
+   "rank": 17,
    "stars": 53,
    "score": 72.3
   },
   "smilemin07/korean-rnd-regs-mcp": {
-   "rank": 17,
+   "rank": 18,
    "stars": 16,
    "score": 72.3
   },
   "taxwoong/nts-tax-mcp": {
-   "rank": 18,
-   "stars": 15,
-   "score": 72.0
-  },
-  "UpstageAI/korean-tax-mcp": {
    "rank": 19,
    "stars": 15,
    "score": 72.0
   },
-  "MarcoYou/open-esg-korea": {
+  "UpstageAI/korean-tax-mcp": {
    "rank": 20,
+   "stars": 15,
+   "score": 72.0
+  },
+  "legalize-kr/cli-tools": {
+   "rank": 21,
+   "stars": 15,
+   "score": 72.0
+  },
+  "MarcoYou/open-esg-korea": {
+   "rank": 22,
    "stars": 11,
    "score": 70.8
   },
   "YoungsoonLee/korea-data-mcp": {
-   "rank": 21,
+   "rank": 23,
    "stars": 10,
    "score": 70.4
   },
   "ChoHyeonChan/maskingtape": {
-   "rank": 22,
+   "rank": 24,
    "stars": 9,
    "score": 70.0
   },
   "heubme2020/datasinking": {
-   "rank": 23,
+   "rank": 25,
    "stars": 25,
    "score": 69.1
   },
   "isnow890/naver-search-mcp": {
-   "rank": 24,
+   "rank": 26,
    "stars": 91,
    "score": 68.6
   },
+  "na77tech-creator/aikstockdata": {
+   "rank": 27,
+   "stars": 6,
+   "score": 68.5
+  },
   "ratelworks/agent-quality-oss": {
-   "rank": 25,
+   "rank": 28,
    "stars": 6,
    "score": 68.5
   },
   "amnotyoung/koica-reg-mcp": {
-   "rank": 26,
+   "rank": 29,
    "stars": 18,
    "score": 67.8
   },
   "jangsejong/tistory-mcp": {
-   "rank": 27,
+   "rank": 30,
    "stars": 5,
    "score": 67.8
   },
   "hjsh200219/korea-public-data-mcp": {
-   "rank": 28,
+   "rank": 31,
    "stars": 14,
    "score": 66.8
   },
   "chrisryugj/korean-dart-mcp": {
-   "rank": 29,
-   "stars": 132,
-   "score": 66.2
+   "rank": 32,
+   "stars": 133,
+   "score": 66.3
   },
   "bucho0110/BC-autocad": {
-   "rank": 30,
+   "rank": 33,
    "stars": 3,
    "score": 66.0
   },
   "tokenismcp/tokenis-mcp": {
-   "rank": 31,
+   "rank": 34,
    "stars": 3,
    "score": 66.0
   },
   "dooray-go/dooray-mcp": {
-   "rank": 32,
+   "rank": 35,
    "stars": 9,
    "score": 65.0
   },
   "raphysicst-create/korean-secondary-learning-map-mcp": {
-   "rank": 33,
+   "rank": 36,
    "stars": 37,
    "score": 64.8
   },
   "gayratjon-02/kakaotalk-mcp-korea": {
-   "rank": 34,
-   "stars": 2,
-   "score": 64.8
-  },
-  "hypn4/tossinvest-mcp": {
-   "rank": 35,
-   "stars": 2,
-   "score": 64.8
-  },
-  "groove79/kmcp": {
-   "rank": 36,
-   "stars": 2,
-   "score": 64.8
-  },
-  "bootpay/bootpay-mcp": {
    "rank": 37,
    "stars": 2,
    "score": 64.8
   },
-  "yjcho9317/nworks": {
+  "hypn4/tossinvest-mcp": {
    "rank": 38,
+   "stars": 2,
+   "score": 64.8
+  },
+  "groove79/kmcp": {
+   "rank": 39,
+   "stars": 2,
+   "score": 64.8
+  },
+  "bootpay/bootpay-mcp": {
+   "rank": 40,
+   "stars": 2,
+   "score": 64.8
+  },
+  "yjcho9317/nworks": {
+   "rank": 41,
    "stars": 28,
    "score": 64.6
   },
   "on-munseo/on-munseo.github.io": {
-   "rank": 39,
+   "rank": 42,
    "stars": 8,
    "score": 64.5
   },
   "chrisryugj/archhub-mcp": {
-   "rank": 40,
+   "rank": 43,
    "stars": 83,
    "score": 64.2
   },
-  "legalize-kr/cli-tools": {
-   "rank": 41,
-   "stars": 15,
-   "score": 62.0
-  },
   "LimEulYoung/lawful-mcp": {
-   "rank": 42,
+   "rank": 44,
    "stars": 4,
    "score": 62.0
   },
   "hyeonsangjeon/kobert-sentiment-api": {
-   "rank": 43,
+   "rank": 45,
    "stars": 4,
    "score": 62.0
   },
   "SonAIengine/ku-portal-mcp": {
-   "rank": 44,
+   "rank": 46,
    "stars": 13,
    "score": 61.5
   },
   "zisu17/korean-taxlaw-mcp": {
-   "rank": 45,
+   "rank": 47,
    "stars": 4,
    "score": 61.0
   },
   "rubatoyd/KCI_openAPI": {
-   "rank": 46,
+   "rank": 48,
    "stars": 4,
    "score": 61.0
   },
   "whdrnr2583-cmd/koreanpulse": {
-   "rank": 47,
+   "rank": 49,
    "stars": 3,
    "score": 61.0
   },
   "taxwoong/labor-mcp": {
-   "rank": 48,
+   "rank": 50,
    "stars": 3,
    "score": 61.0
   },
   "kloud80/datagokr-mcp": {
-   "rank": 49,
+   "rank": 51,
    "stars": 11,
    "score": 60.8
   },
   "edward-kim-dev/kr-pc-deals-mcp": {
-   "rank": 50,
+   "rank": 52,
    "stars": 13,
    "score": 60.5
   },
   "emceeKim/korea-finance-mcp": {
-   "rank": 51,
+   "rank": 53,
    "stars": 60,
    "score": 59.9
   },
   "taesueocpa/mydart-mcp": {
-   "rank": 52,
-   "stars": 2,
-   "score": 59.8
-  },
-  "suspicious-avocado/open-toss": {
-   "rank": 53,
-   "stars": 2,
-   "score": 59.8
-  },
-  "MosslandOpenDevs/alpha": {
    "rank": 54,
    "stars": 2,
    "score": 59.8
   },
-  "changgi/korea-archive-mcp": {
+  "MosslandOpenDevs/alpha": {
    "rank": 55,
    "stars": 2,
    "score": 59.8
   },
-  "chrisryugj/ollama-mcp-host": {
+  "changgi/korea-archive-mcp": {
    "rank": 56,
+   "stars": 2,
+   "score": 59.8
+  },
+  "chrisryugj/ollama-mcp-host": {
+   "rank": 57,
    "stars": 26,
    "score": 59.3
   },
   "taylee9809/budongsan-tax": {
-   "rank": 57,
-   "stars": 2,
-   "score": 58.8
-  },
-  "Bum-Boo/kakaotalk-local-mcp": {
    "rank": 58,
    "stars": 2,
    "score": 58.8
   },
-  "na77tech-creator/aikstockdata": {
+  "Bum-Boo/kakaotalk-local-mcp": {
    "rank": 59,
-   "stars": 6,
-   "score": 58.5
+   "stars": 2,
+   "score": 58.8
   },
   "SeoNaRu/lexguard-mcp": {
    "rank": 60,
@@ -391,52 +391,52 @@
    "stars": 3,
    "score": 51.0
   },
-  "00data-kr/narajangteo-mcp": {
+  "taehyeonglim/korean-elementary-learning-map-mcp": {
    "rank": 79,
-   "stars": 3,
+   "stars": 19,
    "score": 50.0
   },
-  "raphysicst-create/edunet-mcp": {
+  "00data-kr/narajangteo-mcp": {
    "rank": 80,
    "stars": 3,
    "score": 50.0
   },
-  "hollobit/assembly-api-mcp": {
+  "raphysicst-create/edunet-mcp": {
    "rank": 81,
+   "stars": 3,
+   "score": 50.0
+  },
+  "hollobit/assembly-api-mcp": {
+   "rank": 82,
    "stars": 97,
    "score": 49.9
   },
   "zeikar/kimcp": {
-   "rank": 82,
+   "rank": 83,
    "stars": 11,
    "score": 49.8
   },
   "kltng/calendar_converter": {
-   "rank": 83,
-   "stars": 2,
-   "score": 49.8
-  },
-  "raphysicst-create/korean-special-education-learning-map-mcp": {
    "rank": 84,
    "stars": 2,
    "score": 49.8
   },
-  "taehyeonglim/korean-elementary-learning-map-mcp": {
+  "raphysicst-create/korean-special-education-learning-map-mcp": {
    "rank": 85,
-   "stars": 17,
-   "score": 49.6
+   "stars": 2,
+   "score": 49.8
   },
   "scvcoder/korean-privacy-law-mcp": {
    "rank": 86,
    "stars": 4,
    "score": 49.0
   },
-  "raphysicst-create/korean-vocational-learning-map-mcp": {
+  "la1av1a/hospital-fee-mcp": {
    "rank": 87,
    "stars": 3,
    "score": 49.0
   },
-  "la1av1a/hospital-fee-mcp": {
+  "raphysicst-create/korean-vocational-learning-map-mcp": {
    "rank": 88,
    "stars": 3,
    "score": 49.0
@@ -586,17 +586,17 @@
    "stars": 19,
    "score": 36.0
   },
-  "openpharma-org/asia-filings-mcp-server": {
-   "rank": 118,
-   "stars": 3,
-   "score": 36.0
-  },
   "aeriis-kr/opendata-mcp": {
-   "rank": 119,
+   "rank": 118,
    "stars": 11,
    "score": 35.8
   },
   "OneVth/danbooru-tag-rag-mcp": {
+   "rank": 119,
+   "stars": 2,
+   "score": 35.8
+  },
+  "NSLC7779/dk-korea-health-mcp": {
    "rank": 120,
    "stars": 2,
    "score": 35.8
@@ -606,49 +606,49 @@
    "stars": 2,
    "score": 35.8
   },
-  "NSLC7779/dk-korea-health-mcp": {
-   "rank": 122,
-   "stars": 2,
-   "score": 35.8
-  },
   "carasjung/kr-movie-tv-mcp": {
-   "rank": 123,
+   "rank": 122,
    "stars": 2,
    "score": 34.8
   },
   "Jeric1223/tossinvest-mcp": {
-   "rank": 124,
+   "rank": 123,
    "stars": 2,
    "score": 34.8
   },
   "capitalparser/public-data-opportunity-mcp": {
-   "rank": 125,
+   "rank": 124,
    "stars": 2,
    "score": 33.8
   },
   "dahlia/ko-stdict-mcp": {
-   "rank": 126,
+   "rank": 125,
    "stars": 28,
    "score": 32.6
   },
   "jeong-sik/kakao-api-mcp-server": {
-   "rank": 127,
+   "rank": 126,
    "stars": 18,
    "score": 31.8
   },
   "alphago2580/naramarketmcp": {
-   "rank": 128,
+   "rank": 127,
    "stars": 5,
    "score": 31.8
   },
   "aibridge-leo/tradingview-mcp-aibridge": {
-   "rank": 129,
+   "rank": 128,
    "stars": 4,
    "score": 31.0
   },
   "java-jaydev/kiwoom-mcp": {
-   "rank": 130,
+   "rank": 129,
    "stars": 4,
+   "score": 31.0
+  },
+  "openpharma-org/asia-filings-mcp-server": {
+   "rank": 130,
+   "stars": 3,
    "score": 31.0
   },
   "isnow890/data4library-mcp": {
